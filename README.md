@@ -22,6 +22,7 @@ LEETCODE SOLUTION:
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ananya489/LeetCode-Solutions/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/ananya489/LeetCode-Solutions/tree/main/1498-number-of-subsequences-that-satisfy-the-given-sum-condition/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/ananya489/LeetCode-Solutions/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/ananya489/LeetCode-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -43,6 +44,7 @@ LEETCODE SOLUTION:
 | [1446-consecutive-characters](https://github.com/ananya489/LeetCode-Solutions/tree/main/1446-consecutive-characters/) | Easy |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/ananya489/LeetCode-Solutions/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
 | [3498-reverse-degree-of-a-string](https://github.com/ananya489/LeetCode-Solutions/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/ananya489/LeetCode-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
