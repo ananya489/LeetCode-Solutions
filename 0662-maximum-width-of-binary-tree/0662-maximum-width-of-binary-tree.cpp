@@ -17,10 +17,11 @@ public:
         long long ans=0;
         queue<pair<TreeNode*,long long>>q;
         q.push({root,0});
+        long long first,last;
         while(!q.empty()){
         int n=q.size();
         long long  m_min=q.front().second;
-        long long first,last;
+        // long long first,last;
         for(int i=0;i<n;i++){
             long long cur_id=q.front().second-m_min;
             TreeNode* node=q.front().first;
