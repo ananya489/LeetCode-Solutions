@@ -477,6 +477,7 @@ LEETCODE SOLUTION:
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ananya489/LeetCode-Solutions/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/ananya489/LeetCode-Solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/ananya489/LeetCode-Solutions/tree/main/0590-n-ary-tree-postorder-traversal/) | Easy |
+| [0662-maximum-width-of-binary-tree](https://github.com/ananya489/LeetCode-Solutions/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -491,6 +492,7 @@ LEETCODE SOLUTION:
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ananya489/LeetCode-Solutions/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/ananya489/LeetCode-Solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/ananya489/LeetCode-Solutions/tree/main/0590-n-ary-tree-postorder-traversal/) | Easy |
+| [0662-maximum-width-of-binary-tree](https://github.com/ananya489/LeetCode-Solutions/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -507,6 +509,7 @@ LEETCODE SOLUTION:
 | [0145-binary-tree-postorder-traversal](https://github.com/ananya489/LeetCode-Solutions/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ananya489/LeetCode-Solutions/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/ananya489/LeetCode-Solutions/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [0662-maximum-width-of-binary-tree](https://github.com/ananya489/LeetCode-Solutions/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -518,6 +521,7 @@ LEETCODE SOLUTION:
 | [0101-symmetric-tree](https://github.com/ananya489/LeetCode-Solutions/tree/main/0101-symmetric-tree/) | Easy |
 | [0102-binary-tree-level-order-traversal](https://github.com/ananya489/LeetCode-Solutions/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/ananya489/LeetCode-Solutions/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0662-maximum-width-of-binary-tree](https://github.com/ananya489/LeetCode-Solutions/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
 ## DP on Trees
 | Problem Name | Difficulty |
 | ------- | ------- |
