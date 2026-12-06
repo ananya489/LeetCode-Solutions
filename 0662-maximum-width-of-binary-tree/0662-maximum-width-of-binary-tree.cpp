@@ -21,7 +21,6 @@ public:
         while(!q.empty()){
         int n=q.size();
         long long  m_min=q.front().second;
-        // long long first,last;
         for(int i=0;i<n;i++){
             long long cur_id=q.front().second-m_min;
             TreeNode* node=q.front().first;
