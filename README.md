@@ -174,6 +174,7 @@ LEETCODE SOLUTION:
 | [2094-finding-3-digit-even-numbers](https://github.com/ananya489/LeetCode-Solutions/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/ananya489/LeetCode-Solutions/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2256-minimum-average-difference](https://github.com/ananya489/LeetCode-Solutions/tree/main/2256-minimum-average-difference/) | Medium |
+| [2270-number-of-ways-to-split-array](https://github.com/ananya489/LeetCode-Solutions/tree/main/2270-number-of-ways-to-split-array/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ananya489/LeetCode-Solutions/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2643-row-with-maximum-ones](https://github.com/ananya489/LeetCode-Solutions/tree/main/2643-row-with-maximum-ones/) | Easy |
 | [2679-sum-in-a-matrix](https://github.com/ananya489/LeetCode-Solutions/tree/main/2679-sum-in-a-matrix/) | Medium |
@@ -280,6 +281,7 @@ LEETCODE SOLUTION:
 | [1004-max-consecutive-ones-iii](https://github.com/ananya489/LeetCode-Solutions/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/ananya489/LeetCode-Solutions/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 | [2256-minimum-average-difference](https://github.com/ananya489/LeetCode-Solutions/tree/main/2256-minimum-average-difference/) | Medium |
+| [2270-number-of-ways-to-split-array](https://github.com/ananya489/LeetCode-Solutions/tree/main/2270-number-of-ways-to-split-array/) | Medium |
 ## Pigeonhole Principle
 | Problem Name | Difficulty |
 | ------- | ------- |
