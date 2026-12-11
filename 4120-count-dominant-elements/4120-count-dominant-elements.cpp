@@ -16,7 +16,7 @@ public:
                 c++;
             }
             else{
-                if(2LL*nums[i]>=(long long)nums[i-1]+nums[i+1]){
+                if(2*nums[i]>=nums[i-1]+nums[i+1]){
                     c++;
                 }
             }
